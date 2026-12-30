@@ -1,0 +1,6 @@
+{
+  "name": "SwarCut",
+  "description": "Generate natural Indian voiceovers from subtitles and merge synced audio directly into your video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
